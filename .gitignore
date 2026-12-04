@@ -1,0 +1,10 @@
+research-campus.html
+research-goreng.html
+research-map.osm
+preview/
+*.zip
+*.tar.gz
+.DS_Store
+node_modules/
+.data/
+.test-data/

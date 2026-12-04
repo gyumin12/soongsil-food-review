@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": [
+    "Anonymous registration, invalid category/price/location/image rejected.",
+    "Restaurant, coordinates and photo persist; own custom restaurant supports favorites/reviews.",
+    "Guest and B see public restaurant/photos; B can review/favorite it; duplicate shared listings are rejected and map numbers stay unique.",
+    "Restart/relogin restores restaurant, image and related records; optional price/photo work."
+  ]
+}

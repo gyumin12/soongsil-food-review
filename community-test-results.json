@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checks": [
+    "Guests and other accounts see all restaurant details/photos/reviews; aggregate ratings use both accounts; private favorites and credentials remain private.",
+    "Only the review author can delete; guests, other authors, restaurant owners, stale account headers and cross-origin requests cannot delete someone else’s review. Deletion updates public review counts/average.",
+    "Legacy account records are public without re-registration; duplicate map numbers repaired; logout/restart preserve public content and separate favorites; restaurant deletion cleans references across all accounts."
+  ]
+}

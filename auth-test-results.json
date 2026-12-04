@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": [
+    "Guest private writes blocked; logout invalidates old session.",
+    "B favorites start empty while reviews are public; spoofed user IDs and stale account requests cannot change another account.",
+    "Wrong password and duplicate IDs rejected; A login restores private favorites and own review permissions.",
+    "Input validation, cross-origin protection, private data paths, distinct salted hashes verified.",
+    "Server restart preserves shared reviews and separate favorites; sessions require reauthentication."
+  ]
+}

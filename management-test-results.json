@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": [
+    "Only the owner can edit/delete; anonymous, other-account, seed and cross-origin requests are rejected.",
+    "Edits preserve ID/number/creation date/photo/reviews/favorites; menu, price and map update; invalid/duplicate edits do not corrupt data.",
+    "Photo retention, replacement and explicit removal work independently; removed images are inaccessible.",
+    "Deletion removes only the selected restaurant and its associated photo/reviews/favorites; other records/accounts remain intact; new map numbers stay unique.",
+    "Edits and deletions persist across server restarts with no orphaned records."
+  ]
+}

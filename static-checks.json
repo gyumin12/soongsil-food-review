@@ -1,0 +1,15 @@
+{
+  "restaurants": 12,
+  "html_pages": 9,
+  "local_assets": 20,
+  "checks": [
+    "UTF-8 text",
+    "Local HTML resource paths",
+    "SVG XML validity",
+    "12 unique restaurant IDs",
+    "Restaurant coordinates in campus area",
+    "Nonempty image files",
+    "Embedded font license preserved"
+  ],
+  "errors": []
+}

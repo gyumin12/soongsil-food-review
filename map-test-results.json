@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": [
+    "75% and 50% zoom work; minimum is 50%; a smaller map stays centered.",
+    "Zoom preserves the chosen screen anchor and does not drift after 1,000 in/out cycles.",
+    "Repeated equal-size resize notifications leave the camera unchanged; actual resizing preserves the viewed center.",
+    "Pan bounds, 400% limit, reset and desktop/mobile/fullscreen sizes remain valid."
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "checked": "2026-11-25",
+  "restaurants": [
+    {
+      "id": "goreng",
+      "number": 1,
+      "name": "고렝",
+      "category": "아시안",
+      "kind": "쌀국수 · 팟타이",
+      "image": "ramen",
+      "price": 11000,
+      "menus": [
+        {
+          "name": "팟타이",
+          "price": 11000
+        },
+        {
+          "name": "카오팟",
+          "price": 11000
+        },
+        {
+          "name": "왕갈비 쌀국수",
+          "price": 15000
+        }
+      ],
+      "source": "https://www.diningcode.com/profile.php?rid=I5fauK5zG7xk",
+      "locationSource": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=6454",
+      "hours": "월–토 11:00–21:00 · 휴게 15:00–17:00",
+      "description": "쌀국수부터 볶음면까지, 동남아 메뉴가 생각나는 날.",
+      "address": "서울특별시 동작구 상도로61길 72",
+      "lat": 37.4944339,
+      "lng": 126.9586334,
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "burrito",
+      "number": 2,
+      "name": "부리또집",
+      "category": "간편식",
+      "kind": "부리또 · 세트",
+      "image": "salad",
+      "price": 4400,
+      "menus": [
+        {
+          "name": "단품 부리또",
+          "price": 4400
+        },
+        {
+          "name": "음료세트",
+          "price": 5400
+        },
+        {
+          "name": "튀김세트",
+          "price": 7600
+        }
+      ],
+      "source": "https://www.diningcode.com/profile.php?rid=UYu9bTveLzbd",
+      "locationSource": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=1213",
+      "hours": null,
+      "description": "부리또 한 손에 담아 가볍게 고르는 학교 앞 한 끼.",
+      "address": "서울특별시 동작구 상도로61길 23",
+      "lat": 37.495058,
+      "lng": 126.956241,
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "ginza",
+      "number": 3,
+      "name": "긴자료코 숭실대입구역점",
+      "category": "일식",
+      "kind": "돈까스 · 카레",
+      "image": "ramen",
+      "price": 14000,
+      "menus": [
+        {
+          "name": "데미그라스 돈까스",
+          "price": 14000
+        },
+        {
+          "name": "가츠카레라이스",
+          "price": 12000
+        },
+        {
+          "name": "데미그라스 돈까스 세트",
+          "price": 18000
+        }
+      ],
+      "source": "https://www.diningcode.com/profile.php?rid=nUk5WjfnVo2e",
+      "locationSource": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=6449",
+      "hours": "11:00–21:00 · 휴게 15:00–16:00",
+      "description": "돈까스와 카레 중 오늘 먹고 싶은 메뉴를 골라봐요.",
+      "address": "서울특별시 동작구 사당로 12",
+      "lat": 37.4952751,
+      "lng": 126.9556539,
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "pasta",
+      "number": 4,
+      "name": "뚝배기스파게티",
+      "category": "양식",
+      "kind": "파스타 · 볶음밥",
+      "image": "pasta",
+      "price": 7000,
+      "menus": [
+        {
+          "name": "토마토 치즈오븐",
+          "price": 7000
+        },
+        {
+          "name": "크림 닭다리살",
+          "price": 9000
+        },
+        {
+          "name": "새우 볶음밥",
+          "price": 7500
+        }
+      ],
+      "source": "https://www.diningcode.com/profile.php?rid=RLTld2HxS6vV",
+      "locationSource": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=6453",
+      "hours": null,
+      "description": "사당로에서 찾는 따뜻한 파스타 한 그릇.",
+      "address": "서울특별시 동작구 사당로 42",
+      "lat": 37.4946735,
+      "lng": 126.9589811,
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "shabu",
+      "number": 5,
+      "name": "샤브로21 숭실대",
+      "category": "한식",
+      "kind": "1인 샤브샤브",
+      "image": "salad",
+      "price": 8000,
+      "menus": [
+        {
+          "name": "샤브로21 샤브샤브",
+          "price": 8000
+        },
+        {
+          "name": "얼큰 샤브샤브",
+          "price": 9000
+        },
+        {
+          "name": "미소 샤브샤브",
+          "price": 9000
+        }
+      ],
+      "source": "https://www.daangn.com/kr/local-profile/샤브로21-숭실대-8vfo98vgkycm/",
+      "locationSource": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=6447",
+      "hours": null,
+      "description": "혼자서도 고를 수 있는 1인 샤브샤브 메뉴.",
+      "address": "서울특별시 동작구 상도로61길 26",
+      "lat": 37.4949151,
+      "lng": 126.9561921,
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "hecbob",
+      "number": 6,
+      "name": "핵밥 숭실대점",
+      "category": "일식",
+      "kind": "덮밥 · 소바",
+      "image": "salad",
+      "price": 10900,
+      "menus": [
+        {
+          "name": "고기듬뿍덮밥",
+          "price": 10900
+        },
+        {
+          "name": "매운부타덮밥",
+          "price": 11900
+        },
+        {
+          "name": "마제소바",
+          "price": 11900
+        }
+      ],
+      "source": "https://www.diningcode.com/profile.php?rid=bm8WxbiTAbc7",
+      "locationSource": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=6446",
+      "hours": null,
+      "description": "덮밥과 소바로 고르는 든든한 한 끼.",
+      "address": "서울특별시 동작구 상도로67길 27",
+      "lat": 37.4948356,
+      "lng": 126.9563996,
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "seolssam",
+      "number": 7,
+      "name": "설쌈냉면",
+      "category": "한식",
+      "kind": "냉면",
+      "image": "ramen",
+      "price": null,
+      "menus": [
+        {
+          "name": "냉면",
+          "price": null
+        }
+      ],
+      "source": "https://www.diningcode.com/profile.php?rid=iLs01UHtdiel",
+      "locationSource": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=1208",
+      "hours": null,
+      "description": "시원한 면 요리를 찾는 날, 사당로의 냉면집.",
+      "address": "서울특별시 동작구 사당로 20",
+      "lat": 37.4951569,
+      "lng": 126.9567399,
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "myeon",
+      "number": 8,
+      "name": "면식당 상도점",
+      "category": "일식",
+      "kind": "면 요리",
+      "image": "ramen",
+      "price": null,
+      "menus": [],
+      "source": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=1209",
+      "locationSource": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=1209",
+      "hours": null,
+      "description": "사당로 24에 있는 일식 식당. 메뉴는 매장 안내를 확인해요.",
+      "address": "서울특별시 동작구 사당로 24",
+      "lat": 37.4950807,
+      "lng": 126.9570285,
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "phomin",
+      "number": 9,
+      "name": "베트남식당 퍼민",
+      "category": "아시안",
+      "kind": "베트남 음식",
+      "image": "ramen",
+      "price": null,
+      "menus": [],
+      "source": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=1218",
+      "locationSource": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=1218",
+      "hours": null,
+      "description": "사당로에서 찾아보는 베트남 음식점.",
+      "address": "서울특별시 동작구 사당로 36",
+      "lat": 37.4949009,
+      "lng": 126.9583177,
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "subway",
+      "number": 10,
+      "name": "써브웨이 숭실대점",
+      "category": "간편식",
+      "kind": "샌드위치 · 샐러드",
+      "image": "salad",
+      "price": null,
+      "menus": [],
+      "source": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=6451",
+      "locationSource": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=6451",
+      "hours": null,
+      "description": "샌드위치나 샐러드로 가볍게 고르는 한 끼.",
+      "address": "서울특별시 동작구 사당로 10",
+      "lat": 37.4953334,
+      "lng": 126.9554648,
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "mcdonalds",
+      "number": 11,
+      "name": "맥도날드 숭실대점",
+      "category": "간편식",
+      "kind": "버거",
+      "image": "burger",
+      "price": null,
+      "menus": [],
+      "source": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=1207",
+      "locationSource": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=1207",
+      "hours": null,
+      "description": "사당로에서 찾는 버거 한 끼.",
+      "address": "서울특별시 동작구 사당로 22",
+      "lat": 37.495102,
+      "lng": 126.9568905,
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "mala",
+      "number": 12,
+      "name": "샹츠마라 숭실대점",
+      "category": "중식",
+      "kind": "마라탕 · 마라샹궈",
+      "image": "ramen",
+      "price": null,
+      "menus": [],
+      "source": "https://www.diningcode.com/rank/서울특별시-동작구-사당로-20",
+      "locationSource": "https://www.bdai.co.kr/company/campus/?school=soongsil&cat=food&place=1221",
+      "hours": null,
+      "description": "매콤한 국물이나 마라샹궈가 생각나는 날.",
+      "address": "서울특별시 동작구 사당로 20",
+      "lat": 37.4951369,
+      "lng": 126.9567133,
+      "checked": "2026-11-25"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "도쿄라멘3900",
+      "reason": "폐점 표시가 있는 출처와 기존 목록이 상충하여 제외",
+      "source": "https://polle.com/place/1KXRPQ/도쿄라멘%203900"
+    }
+  ],
+  "notes": [
+    "가격은 공개 목록에 표시된 참고 가격이며 최신 실판매가를 보장하지 않음",
+    "리뷰와 평점은 외부 서비스에서 가져오지 않음",
+    "사진은 기존 시안의 음식 예시 이미지이며 실제 매장 사진이 아님",
+    "지도 좌표는 BDAI 공개 식당 목록, 도로는 OSM 실데이터"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checks": [
+    "Each save builds a new version; earlier versions stay unchanged even when a restaurant deletion updates other accounts, and the lookup index always matches accounts.json.",
+    "Rejected requests leave both the in-memory data and accounts.json untouched.",
+    "After a restart the rebuilt index matches the saved data and new map numbers continue in order."
+  ]
+}

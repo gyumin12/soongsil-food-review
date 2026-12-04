@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import vm from 'node:vm';
+const sandbox={window:{}};vm.runInNewContext(await fs.readFile('dist/map-camera.js','utf8'),sandbox);
+const Camera=sandbox.window.HankkiMapCamera,checks=[];
+const near=(actual,expected)=>assert(Math.abs(actual-expected)<1e-8,`${actual} != ${expected}`);
+const camera=new Camera();camera.resize(900,430);
+camera.zoomTo(.75);near(camera.zoom,.75);camera.zoomTo(.5);near(camera.zoom,.5);camera.zoomTo(.01);near(camera.zoom,.5);
+near(camera.x,(camera.vw-camera.width)/2);near(camera.y,(camera.vh-camera.height)/2);
+checks.push('75% and 50% zoom work; minimum is 50%; a smaller map stays centered.');
+camera.zoomTo(2);camera.center({x:.5,y:.5});
+const point=camera.point(360,180);camera.zoomTo(2.5,{x:360,y:180});near(camera.point(360,180).x,point.x);near(camera.point(360,180).y,point.y);
+const original=camera.point();for(let i=0;i<1000;i++){camera.zoomTo(2.75);camera.zoomTo(2.5);}near(camera.point().x,original.x);near(camera.point().y,original.y);
+checks.push('Zoom preserves the chosen screen anchor and does not drift after 1,000 in/out cycles.');
+const before=JSON.stringify(camera);for(let i=0;i<1000;i++)assert.equal(camera.resize(900,430),false);assert.equal(JSON.stringify(camera),before);
+camera.panTo(-123,-84);const center=camera.point();camera.resize(1000,500);near(camera.point().x,center.x);near(camera.point().y,center.y);
+checks.push('Repeated equal-size resize notifications leave the camera unchanged; actual resizing preserves the viewed center.');
+camera.panTo(99999,99999);near(camera.x,0);near(camera.y,0);camera.panTo(-99999,-99999);near(camera.x,camera.vw-camera.width);near(camera.y,camera.vh-camera.height);
+camera.zoomTo(99);near(camera.zoom,4);camera.reset();near(camera.zoom,1);near(camera.point().x,.5);near(camera.point().y,.5);
+for(const [width,height] of [[320,330],[390,580],[1280,720]]){camera.resize(width,height);camera.zoomTo(.5);assert(camera.x>=0&&camera.y>=0);camera.zoomTo(4);camera.center({x:.5,y:.5});assert(camera.x<=0&&camera.y<=0);}
+checks.push('Pan bounds, 400% limit, reset and desktop/mobile/fullscreen sizes remain valid.');
+const results={passed:true,checks};await fs.writeFile('map-test-results.json',JSON.stringify(results,null,2));console.log(JSON.stringify(results));

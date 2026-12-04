@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": [
+    "Photos are saved as image files under .data/photos; accounts.json keeps only type and path; failed registrations leave no stray files and the photo folder is not publicly served.",
+    "Keeping a photo reuses its file; replacing or removing a photo deletes the old file.",
+    "Deleting a restaurant deletes its photo file.",
+    "Old base64 photos in accounts.json are moved to files on startup; unreferenced photo files and unfinished temporary files are cleaned up while unrelated files are kept."
+  ]
+}
